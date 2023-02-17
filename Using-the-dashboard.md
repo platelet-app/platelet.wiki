@@ -26,7 +26,7 @@ Tasks are automatically categorised into different columns.
 
 You can switch between in progress and completed tasks using the chips up here.
 
-![inprogress](https://user-images.githubusercontent.com/32309223/219563475-4b956ab5-b52b-4247-aa1b-40d6aaa7d47b.png)
+![inprogress](https://user-images.githubusercontent.com/32309223/219566180-cd919488-f55c-4371-bd57-18e8f13a7785.png)
 
 Four more categories will be shown.
 
