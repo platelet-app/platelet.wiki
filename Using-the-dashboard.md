@@ -22,7 +22,7 @@ Tasks are automatically categorised into different columns.
 
 * **NEW** tasks have not been assigned to a rider.
 * **ACTIVE** tasks have been assigned to a rider.
-* **PICKED** UP and **DELIVERED** are for jobs that have been picked up or delivered.
+* **PICKED** UP and **DELIVERED** are for tasks that have been picked up or delivered.
 
 ![categories](https://user-images.githubusercontent.com/32309223/219561354-c774f041-a6dc-46f0-8d8f-f7c09312ada6.png)
 
