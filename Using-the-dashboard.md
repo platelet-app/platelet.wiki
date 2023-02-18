@@ -1,6 +1,8 @@
+# Using the dashboard
+
 The platelet dashboard lets coordinators and riders see and navigate tasks that have been assigned to them. In this article, you'll learn how to use some features of the dashboard.
 
-# Task Cards
+## Task Cards
 
 Each task is represented by a card, which contains a summary of information about it.
 
@@ -14,7 +16,7 @@ Each task is represented by a card, which contains a summary of information abou
 
 To see more detail about a task, you can tap or click the card.
 
-# Categories
+## Categories
 
 Tasks are automatically categorised into different columns.
 
@@ -35,7 +37,7 @@ Four more categories will be shown.
 * **ABANDONED** are for any picked up tasks that were cancelled.
 * **REJECTED** are for any rejected tasks.
 
-# Filtering
+## Filtering
 
 You can filter tasks using the search at the top of the dashboard. This will search the rider role, priority, and deliver and pick up addresses. You can combine terms to narrow down what you're looking for.
 
@@ -47,7 +49,7 @@ Click the chips with rider's names to filter tasks to only those assigned to tha
 
 Click the chip again to clear it and show all tasks. You can combine search terms with the rider chip to narrow down tasks even further.
 
-# Role views
+## Role views
 
 If you have both the coordinator and rider role, you must choose the right role view before starting to use the dashboard.
 
